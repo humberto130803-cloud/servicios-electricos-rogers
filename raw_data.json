@@ -1,0 +1,55 @@
+{
+  "google": {
+    "name": "Servicios Eléctricos Roger´s",
+    "category": "Electricista",
+    "address": "ciudad jardín, casa H26, Av. José de Fábrega, Panamá, Provincia de Panamá",
+    "phone": "6483-6212",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 7:30 a.m. a 8 p.m., Copiar el horario de atención"
+    },
+    "rating": "4.9",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "jose angel miranda\n4 opiniones · 3 fotos",
+        "stars": "5",
+        "text": "Muy buena atención por parte del personal y su calidad y eficiencia. Lo recomiendo."
+      },
+      {
+        "name": "jose angel miranda\n4 opiniones · 3 fotos",
+        "stars": "5",
+        "text": "Muy buena atención por parte del personal y su calidad y eficiencia. Lo recomiendo."
+      },
+      {
+        "name": "Jose Alberto Tejada\nLocal Guide · 131 opiniones · 34 fotos",
+        "stars": "5",
+        "text": "Muy buen trabajo realizado, impecable instalación de una toma 220v para aire acondicionado y corrigió un corto de años que nadie lo pudo corregir antes. Full recomendado. Adjunto parte de lo realizado"
+      },
+      {
+        "name": "Jose Alberto Tejada\nLocal Guide · 131 opiniones · 34 fotos",
+        "stars": "5",
+        "text": "Muy buen trabajo realizado, impecable instalación de una toma 220v para aire acondicionado y corrigió un corto de años que nadie lo pudo corregir antes. Full recomendado. Adjunto parte de lo realizado"
+      },
+      {
+        "name": "K P (PanamaHat)\n3 opiniones · 8 fotos",
+        "stars": "5",
+        "text": "Roger muy buen. Lo recomiendo!"
+      },
+      {
+        "name": "K P (PanamaHat)\n3 opiniones · 8 fotos",
+        "stars": "5",
+        "text": "Roger muy buen. Lo recomiendo!"
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T16:26:40.127842"
+}
